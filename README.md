@@ -5,7 +5,7 @@
 - [Portada oficial de DidaxIA](https://didaxia.pro/)
 - [Entrar a la plataforma](https://app.didaxia.pro/)
 
-Este repositorio privado reúne el código, el corpus y las instrucciones de instalación de la entrega universitaria. [Ver la versión de entrega](https://github.com/YeisonMunoz69/DidaxIA-Universidad/tree/entrega-universitaria).
+Este repositorio público reúne el código, el corpus y las instrucciones de instalación de la entrega universitaria. [Ver la versión de entrega](https://github.com/YeisonMunoz69/DidaxIA-Universidad/tree/entrega-universitaria).
 
 ## El trabajo de grado
 
