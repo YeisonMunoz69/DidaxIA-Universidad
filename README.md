@@ -18,10 +18,27 @@
 
 En el computador, la pantalla reúne la conversación y las expresiones del ejercicio. En el celular se puede escribir con el teclado matemático y comparar una función con su derivada.
 
-Dos fragmentos de la sustentación muestran cómo se usa DidaxIA. Ambos son videos MP4 sin audio.
+<details>
+<summary><strong>Ver cómo se pasa de la pista a la gráfica · 18 s</strong></summary>
 
-- [De la pista a la gráfica (18 s)](docs/videos/tutor-grafica.mp4). Desde la conversación, el estudiante abre la gráfica de la función, cambia la escala y consulta la tabla de valores.
-- [Indicadores del grupo (9 s)](docs/videos/indicadores.mp4). El equipo de investigación revisa la actividad semanal y abre la opción para descargar la ficha del indicador «Retorno a 7 días».
+Desde la conversación, el estudiante abre la gráfica de la función, cambia la escala y consulta la tabla de valores.
+
+[![Demostración de la sustentación. El estudiante amplía la curva y consulta las coordenadas de varios puntos.](docs/videos/tutor-grafica.webp)](docs/videos/tutor-grafica.mp4?raw=1)
+
+[Descargar el video de la graficadora](docs/videos/tutor-grafica.mp4?raw=1) · MP4 sin audio · 2,09 MB
+
+</details>
+
+<details>
+<summary><strong>Ver cómo se consulta la actividad del grupo · 9 s</strong></summary>
+
+El equipo de investigación revisa la actividad semanal y abre la opción para descargar la ficha del indicador «Retorno a 7 días».
+
+[![Demostración de la sustentación. El panel muestra los indicadores de uso del tutor y permite elegir una ficha para descargarla en PDF.](docs/videos/indicadores.webp)](docs/videos/indicadores.mp4?raw=1)
+
+[Descargar el video del panel de investigación](docs/videos/indicadores.mp4?raw=1) · MP4 sin audio · 1,03 MB
+
+</details>
 
 La [portada pública](https://didaxia.pro/) permite recorrer las pantallas sin iniciar sesión. Para conversar con el tutor se necesita una cuenta institucional autorizada.
 

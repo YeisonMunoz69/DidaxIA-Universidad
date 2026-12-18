@@ -18,10 +18,27 @@
 
 The desktop view keeps the conversation and the expressions for the exercise side by side. On a phone, students can use a math keyboard and plot a function alongside its derivative.
 
-Two clips from the thesis defense show DidaxIA in use. Both are silent MP4 videos with the interface in Spanish.
+<details>
+<summary><strong>Watch a student go from a hint to a graph · 18 s</strong></summary>
 
-- [From a hint to a graph (18 s)](docs/videos/tutor-grafica.mp4). A student opens the graph from the conversation, changes the scale and checks the table of values.
-- [Group activity (9 s)](docs/videos/indicadores.mp4). The research team checks weekly activity and opens the download dialog for the seven-day return report.
+A student opens the graph from the conversation, changes the scale and checks the table of values.
+
+[![Thesis defense demo. The student zooms in on the curve and checks the coordinates of several points.](docs/videos/tutor-grafica.webp)](docs/videos/tutor-grafica.mp4?raw=1)
+
+[Download the graphing demo](docs/videos/tutor-grafica.mp4?raw=1) · Silent MP4 · Spanish interface · 2.09 MB
+
+</details>
+
+<details>
+<summary><strong>Watch the research team check group activity · 9 s</strong></summary>
+
+The research team checks weekly activity and opens the download dialog for the seven-day return report.
+
+[![Thesis defense demo. The dashboard shows usage statistics and lets the team select a report to download as a PDF.](docs/videos/indicadores.webp)](docs/videos/indicadores.mp4?raw=1)
+
+[Download the research dashboard demo](docs/videos/indicadores.mp4?raw=1) · Silent MP4 · Spanish interface · 1.03 MB
+
+</details>
 
 The [public site](https://didaxia.pro/) offers a tour in Spanish without signing in. Chatting with the tutor requires an authorized institutional account.
 
