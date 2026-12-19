@@ -125,6 +125,8 @@ The dashed arrow shows how the tutor picks up an unfinished exercise. When the s
 
 When a source is needed, the search service retrieves course passages from PostgreSQL using pgvector, an extension that helps find text related to a question. SymPy, the symbolic mathematics engine, checks supported operations. The **“Verificado simbólicamente”** label means that the marked expression passed a symbolic check. A language model can still make mistakes in the explanation even when the calculation is correct.
 
+Before integrating the calculator into DidaxIA, we tested symbolic calculations with SymPy in a [working prototype](https://github.com/YeisonMunoz69/Prototipo-Inicial-Calculadora-Didaxia#readme). You can use it to differentiate **−½ ln(x² + 1)** from the example above and compare the function with its derivative on the same graph.
+
 The [processing sequence](adaptadores/entrantes/http/composicion.py) traces a request from the server to the recorded response. To examine individual decisions, see how the tutor [tracks the exercise](dominio/filtros/continuidad.py), [assesses a proposed step](dominio/filtros/intento.py), [selects a teaching strategy](dominio/filtros/estrategia.py) and [checks the reply](dominio/filtros/verificacion.py).
 
 <details>

@@ -125,6 +125,8 @@ La flecha discontinua indica que el tutor puede retomar un ejercicio pendiente. 
 
 Cuando se necesita una fuente, el buscador consulta fragmentos del curso en PostgreSQL mediante pgvector, una extensión que permite encontrar textos relacionados con la pregunta. SymPy, el motor de cálculo simbólico, comprueba las operaciones que admite. El sello **«Verificado simbólicamente»** se refiere a la expresión señalada. La explicación que redacta el modelo de lenguaje puede contener errores incluso si el cálculo es correcto.
 
+Antes de integrar la calculadora en DidaxIA, probamos el cálculo simbólico con SymPy en un [primer prototipo funcional](https://github.com/YeisonMunoz69/Prototipo-Inicial-Calculadora-Didaxia/blob/main/README.es.md). Allí se puede reproducir la derivada de **−½ ln(x² + 1)** del ejemplo anterior y comparar la función con su derivada en la gráfica.
+
 El [orden de las operaciones](adaptadores/entrantes/http/composicion.py) permite seguir una consulta desde el servidor hasta el registro de la respuesta. Para revisar decisiones concretas, se puede consultar cómo se [conserva el ejercicio](dominio/filtros/continuidad.py), [evalúa un intento](dominio/filtros/intento.py), [elige una estrategia de ayuda](dominio/filtros/estrategia.py) y [comprueba la respuesta](dominio/filtros/verificacion.py).
 
 <details>
